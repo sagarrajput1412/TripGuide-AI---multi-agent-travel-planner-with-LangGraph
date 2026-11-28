@@ -41,7 +41,7 @@ all coordinated through a LangGraph workflow with MCP-based tool integrations.
 ## State and MCP Integration
 
 This project integrates MCP in several places:
-
+- uv run --with mcp==1.28.1 python
 - `Tavily` search uses a remote MCP endpoint at `https://mcp.tavily.com/mcp/`
 - `AviationStack` uses a local stdio MCP command: `uvx aviationstack-mcp`
 - `Weather` is implemented with a custom local MCP server in `custom_weather_mcp_server.py`
